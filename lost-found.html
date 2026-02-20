@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Report Lost Item Campus Portal</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main class="wrap">
+
+        <nav class="topnav">
+            <a class="brand-mini" href="index.html">
+                <span class="brand-mini-mark"></span>
+                <span class="brand-mini-text">Campus Portal</span>
+            </a>
+
+            <input type="checkbox" id="navToggle" class="nav-toggle">
+            <label for="navToggle" class="nav-btn" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <div class="nav-links">
+                <a class="link" href="index.html">Login</a>
+                <a class="link" href="dashboard.html">Dashboard</a>
+                <a class="link" href="lost-found.html">Lost Item</a>
+                <a class="link" href="events.html">Events</a>
+                <a class="link" href="complaints.html">Complaints</a>
+                <a class="link" href="admin.html">Admin</a>
+            </div>
+        </nav>
+
+        <section class="card">
+            <div class="card-head">
+                <span class="head-icon green"></span>
+                <div class="head-title">Lost + Found Report</div>
+            </div>
+
+
+            <form action="lost-found.html" method="get" class="pad">
+                <h3 class="section-title">Report Lost Item</h3>
+
+                <div class="field">
+                    <label>Item Name</label>
+                    <input class="input" name="item_name" type="text" placeholder="">
+                </div>
+
+                <div class="field">
+                    <label>Category</label>
+                    <div class="two">
+                        <select class="input" name="type">
+                            <option>Return</option>
+                            <option>Lost</option>
+                            <option>Found</option>
+                        </select>
+
+                        <select class="input" name="category">
+                            <option>Electronics</option>
+                            <option>Stationery</option>
+                            <option>Documents</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label>Description</label>
+                    <textarea class="input input-area" name="description"></textarea>
+                </div>
+
+                <div class="field">
+                    <label>Location</label>
+                    <select class="input" name="location">
+                        <option>Select location</option>
+                        <option>Main Campus</option>
+                        <option>City Park</option>
+                        <option>Library</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label>Urgency</label>
+                    <div class="urgency">
+                        <label class="pill">
+                            <input type="radio" name="urgency" value="low" checked hidden>
+                            <i class="dot low"></i>Low
+                        </label>
+                        <label class="pill">
+                            <input type="radio" name="urgency" value="medium" hidden>
+                            <i class="dot med"></i>Medium
+                        </label>
+                        <label class="pill">
+                            <input type="radio" name="urgency" value="high" hidden>
+                            <i class="dot high"></i>High
+                        </label>
+                    </div>
+                </div>
+
+                <div class="center">
+                    <button class="btn btn-primary w-240" type="submit">Submit Complaint</button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+</body>
+
+</html>

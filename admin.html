@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Campus Portal</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main class="wrap">
+        <nav class="topnav">
+            <a class="brand-mini" href="index.html">
+                <span class="brand-mini-mark"></span>
+                <span class="brand-mini-text">Campus Portal</span>
+            </a>
+
+            <!-- Toggle -->
+            <input type="checkbox" id="navToggle" class="nav-toggle">
+            <label for="navToggle" class="nav-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- Links -->
+            <div class="nav-links">
+                <a class="link" href="index.html">Login</a>
+                <a class="link" href="dashboard.html">Dashboard</a>
+                <a class="link" href="lost-found.html">Lost Item</a>
+                <a class="link" href="events.html">Events</a>
+                <a class="link" href="complaints.html">Complaints</a>
+                <a class="link" href="admin.html">Admin</a>
+            </div>
+        </nav>
+
+
+        <section class="card">
+            <div class="card-head">
+                <span class="head-icon green"></span>
+                <div class="head-title">Admin Dashboard</div>
+            </div>
+
+            <div class="admin">
+                <div>
+                    <div class="kpis">
+                        <div class="kpi">
+                            <div class="kpi-top"><span class="kpi-icon green"></span><span>Total Users</span></div>
+                            <div class="kpi-num">540</div>
+                        </div>
+                        <div class="kpi">
+                            <div class="kpi-top"><span class="kpi-icon red"></span><span>Open Complaints</span></div>
+                            <div class="kpi-num">12</div>
+                        </div>
+                        <div class="kpi">
+                            <div class="kpi-top"><span class="kpi-icon amber"></span><span>Lost Items Pending</span>
+                            </div>
+                            <div class="kpi-num">6</div>
+                        </div>
+                        <div class="kpi">
+                            <div class="kpi-top"><span class="kpi-icon green"></span><span>Active Volunteers</span>
+                            </div>
+                            <div class="kpi-num">24</div>
+                        </div>
+                    </div>
+
+                    <div class="panel">
+                        <div class="panel-head">Complaints Management</div>
+
+                        <div class="cm-row"><span>506 • Doc Micher</span><span class="chip green">Complaint</span></div>
+                        <div class="cm-row"><span>502 • Mug Nphen</span><span class="chip amber">Donation</span></div>
+                        <div class="cm-row"><span>505 • Wore Fendly</span><span class="chip blue">Resolved</span></div>
+                        <div class="cm-row"><span>508 • Nav Lead</span><span class="chip green">Lost &amp; Found</span>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="notify">
+                    <div class="notify-head">
+                        <div class="notify-title">Notifications</div>
+                        <div style="opacity:.7; font-weight:900;">⋯</div>
+                    </div>
+
+                    <div class="notify-list">
+                        <div class="note">
+                            <div class="note-left">
+                                <span class="note-ico amber"></span>
+                                <div>
+                                    <div class="note-title">Complaint Marked as Resolved</div>
+                                    <div class="note-sub">2153S390</div>
+                                </div>
+                            </div>
+                            <div class="note-time">43m</div>
+                        </div>
+
+                        <div class="note">
+                            <div class="note-left">
+                                <span class="note-ico blue"></span>
+                                <div>
+                                    <div class="note-title">Laptop Found: Matches with Your Report!</div>
+                                    <div class="note-sub">3155S0 • 9DC839</div>
+                                </div>
+                            </div>
+                            <div class="note-time">41m</div>
+                        </div>
+
+                        <div class="note">
+                            <div class="note-left">
+                                <span class="note-ico green"></span>
+                                <div>
+                                    <div class="note-title">Reminder: Event Tomorrow</div>
+                                    <div class="note-sub">2115S239</div>
+                                </div>
+                            </div>
+                            <div class="note-time">41m</div>
+                        </div>
+
+                        <div class="note">
+                            <div class="note-left">
+                                <span class="note-ico gray"></span>
+                                <div>
+                                    <div class="note-title">Staff Request!</div>
+                                    <div class="note-sub">2233 R8</div>
+                                </div>
+                            </div>
+                            <div class="note-time">30m</div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Complaints Campus Portal</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main class="wrap">
+        <nav class="topnav">
+            <a class="brand-mini" href="index.html">
+                <span class="brand-mini-mark"></span>
+                <span class="brand-mini-text">Campus Portal</span>
+            </a>
+
+            <!-- Toggle -->
+            <input type="checkbox" id="navToggle" class="nav-toggle">
+            <label for="navToggle" class="nav-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- Links -->
+            <div class="nav-links">
+                <a class="link" href="index.html">Login</a>
+                <a class="link" href="dashboard.html">Dashboard</a>
+                <a class="link" href="lost-found.html">Lost Item</a>
+                <a class="link" href="events.html">Events</a>
+                <a class="link" href="complaints.html">Complaints</a>
+                <a class="link" href="admin.html">Admin</a>
+            </div>
+        </nav>
+
+
+        <section class="card">
+            <div class="card-head">
+                <span class="head-icon blue"></span>
+                <div class="head-title">Submit Complaint</div>
+            </div>
+
+            <form action="complaints.html" method="get" class="pad">
+                <div class="field">
+                    <label>Complaint Title</label>
+                    <input class="input" name="title" type="text" placeholder="">
+                </div>
+                <form action="complaints.html" method="get" class="pad">
+
+                    <div class="field">
+                        <label>Complaint Title</label>
+                        <input class="input" name="title" type="text" placeholder="">
+                    </div>
+
+                    <div class="field">
+                        <label>Category</label>
+                        <select class="input" name="category">
+                            <option>Hostel</option>
+                            <option>IT</option>
+                            <option>Security</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>Description</label>
+                        <textarea class="input input-area" name="description"></textarea>
+                    </div>
+
+                    <div class="field">
+                        <label>Location</label>
+                        <select class="input" name="location">
+                            <option>Library</option>
+                            <option>Main Campus</option>
+                            <option>City Park</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>Urgency</label>
+                        <div class="urgency">
+                            <label class="pill">
+                                <input type="radio" name="urgency" value="low" checked hidden>
+                                <i class="dot low"></i>Low
+                            </label>
+                            <label class="pill">
+                                <input type="radio" name="urgency" value="medium" hidden>
+                                <i class="dot med"></i>Medium
+                            </label>
+                            <label class="pill">
+                                <input type="radio" name="urgency" value="high" hidden>
+                                <i class="dot high"></i>High
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="center">
+                        <button class="btn btn-primary w-240" type="submit">Submit Complaint</button>
+                    </div>
+
+                </form>
+
+                </div>
+
+
+                <div class="divider"></div>
+
+                <div class="between">
+                    <div class="section-title" style="margin:0;">My Complaints</div>
+                    <div class="muted">Status: All | Category: All</div>
+                </div>
+
+                <div class="table">
+                    <div class="t-head">
+                        <div>ID</div>
+                        <div>Complaints</div>
+                        <div>Location</div>
+                        <div>Status</div>
+                        <div>Actions</div>
+                    </div>
+
+                    <div class="t-row">
+                        <div>503</div>
+                        <div>Wi-Fi Not Working</div>
+                        <div class="muted">📍 Dr. Next</div>
+                        <div><span class="badge pending">Pending</span></div>
+                        <div class="dots"><i></i><i></i><i></i></div>
+                    </div>
+
+                    <div class="t-row">
+                        <div>504</div>
+                        <div>Leaky Pipe</div>
+                        <div class="muted">📍 City Park</div>
+                        <div><span class="badge resolved">Resolved</span></div>
+                        <div class="dots"><i></i><i></i><i></i></div>
+                    </div>
+                </div>
+                </div>
+        </section>
+    </main>
+</body>
+
+</html>

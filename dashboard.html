@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Campus Portal</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main class="wrap">
+        <nav class="topnav">
+            <a class="brand-mini" href="index.html">
+                <span class="brand-mini-mark"></span>
+                <span class="brand-mini-text">Campus Portal</span>
+            </a>
+
+            <!-- Toggle -->
+            <input type="checkbox" id="navToggle" class="nav-toggle">
+            <label for="navToggle" class="nav-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- Links -->
+            <div class="nav-links">
+                <a class="link" href="index.html">Login</a>
+                <a class="link" href="dashboard.html">Dashboard</a>
+                <a class="link" href="lost-found.html">Lost Item</a>
+                <a class="link" href="events.html">Events</a>
+                <a class="link" href="complaints.html">Complaints</a>
+                <a class="link" href="admin.html">Admin</a>
+            </div>
+        </nav>
+
+        <section class="card">
+            <div class="card-head">
+                <span class="head-icon green"></span>
+                <div class="head-title">Lost &amp; Found Report</div>
+            </div>
+
+            <div class="dash">
+                <aside class="dash-side">
+                    <div class="side-item active"><span class="side-dot"></span>Dashboard</div>
+                    <div class="side-item"><span class="side-dot"></span>Lost &amp; Found</div>
+                    <div class="side-item"><span class="side-dot"></span>Complaints</div>
+                    <div class="side-item"><span class="side-dot"></span>Volunteers</div>
+                    <div class="side-item"><span class="side-dot"></span>Notifications</div>
+                </aside>
+
+                <div class="dash-main">
+                    <div class="kpis">
+                        <div class="kpi">
+                            <div class="kpi-top"><span class="kpi-icon blue"></span><span>Total Reports</span></div>
+                            <div class="kpi-num">128</div>
+                        </div>
+                        <div class="kpi">
+                            <div class="kpi-top"><span class="kpi-icon red"></span><span>Active Complaints</span></div>
+                            <div class="kpi-num">5</div>
+                        </div>
+                        <div class="kpi">
+                            <div class="kpi-top"><span class="kpi-icon green"></span><span>Items Matched</span></div>
+                            <div class="kpi-num">12</div>
+                        </div>
+                        <div class="kpi">
+                            <div class="kpi-top"><span class="kpi-icon amber"></span><span>Events Registered</span>
+                            </div>
+                            <div class="kpi-num">8</div>
+                        </div>
+                    </div>
+
+                    <div class="panel">
+                        <div class="panel-head">Recent Activity</div>
+                        <div class="activity-row"><span>Phone</span><span class="tag pending">Pending</span></div>
+                        <div class="activity-row"><span>Backpack</span><span class="tag resolved">Resolved</span></div>
+                        <div class="activity-row"><span>Wallet</span><span class="tag matching">Matching</span></div>
+                    </div>
+
+                    <div class="dash-actions">
+                        <button class="btn btn-success" type="button">Report Lost Item</button>
+                        <button class="btn btn-ghost" type="button">Submit Complaint</button>
+                        <button class="btn btn-ghost" type="button">Register for Event</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
